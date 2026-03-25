@@ -4,6 +4,8 @@
 require 'pangea-core'
 require 'terraform-synthesizer'
 
+module Pangea; module Resources; module Pagerduty; module Types; end; end; end; end
+
 # Pagerduty resources
 require_relative 'pangea/resources/pagerduty_addon/resource'
 require_relative 'pangea/resources/pagerduty_alert_grouping_setting/resource'
